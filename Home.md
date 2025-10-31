@@ -39,8 +39,8 @@ Streamlitのテキスト表示では、**タイトル**や**ヘヘッダー**、
 
 >import streamlit as st
 >
->st.button("クリック"):
->st.link_button("外部サイトへ", "https://www.example.com")
+>st.button("クリック"):  
+>st.link_button("外部サイトへ", "https://www.example.com")  
 >st.page_link("次のページへ", "次のページ")
 
 * st.button() : ボタンを表示して、クリック時に処理をする
